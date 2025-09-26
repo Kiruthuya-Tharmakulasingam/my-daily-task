@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>My Daily Tasks</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f9;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 500px;
+            margin: 50px auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            color: #007BFF;
+            text-align: left;
+            margin-bottom: 15px;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            text-align: left;
+        }
+
+        li {
+            padding: 8px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        input[type="checkbox"] {
+            margin-right: 10px;
+        }
+
+        .add-task {
+            display: flex;
+            margin-top: 15px;
+        }
+
+        .add-task input {
+            flex: 1;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 6px 0 0 6px;
+            outline: none;
+        }
+
+        .add-task button {
+            background: #28a745;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 0 6px 6px 0;
+            cursor: pointer;
+        }
+
+        .add-task button:hover {
+            background: #218838;
+        }
+
+        footer {
+            margin-top: 20px;
+            font-size: 12px;
+            color: gray;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>My Daily Tasks</h1>
+        <h2>To-Do List</h2>
+        <ul>
+            <li><input type="checkbox"> Complete HTML/CSS project</li>
+            <li><input type="checkbox"> Buy groceries</li>
+            <li><input type="checkbox"> Call mom</li>
+            <li><input type="checkbox"> Exercise for 30 minutes</li>
+        </ul>
+        <div class="add-task">
+            <input type="text" id="add" placeholder="Add new task...">
+            <button>Add Task</button>
+        </div>
+        <footer>&copy; 2023 Simple Task Page</footer>
+    </div>
+</body>
+
+</html>
